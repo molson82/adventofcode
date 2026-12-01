@@ -11,7 +11,7 @@ import (
 func TestPart1Sample(t *testing.T) {
 	sample := utils.ReadInput("./sample.txt")
 	ans := day1.Part1(sample)
-	assert.NotEqual(t, 0, ans)
+	assert.Equal(t, 186276, ans)
 }
 
 // func TestPart1(t *testing.T) {
