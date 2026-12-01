@@ -20,14 +20,14 @@ func TestPart1(t *testing.T) {
 	assert.Equal(t, 30132480, ans)
 }
 
-// func TestPart2Sample(t *testing.T) {
-// 	sample := utils.ReadInput("./sample.txt")
-// 	ans := day1.Part2(sample)
-// 	assert.Equal(t, 0, ans)
-// }
-//
-// func TestPart2(t *testing.T) {
-// 	input := utils.ReadInput("./input.txt")
-// 	ans := day1.Part2(input)
-// 	assert.Equal(t, 0, ans)
-// }
+func TestPart2Sample(t *testing.T) {
+	sample := utils.ReadInput("./sample.txt")
+	ans := day1.Part2(sample)
+	assert.Equal(t, 193050, ans)
+}
+
+func TestPart2(t *testing.T) {
+	input := utils.ReadInput("./input.txt")
+	ans := day1.Part2(input)
+	assert.Equal(t, 13971330, ans)
+}
